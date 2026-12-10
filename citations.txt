@@ -1,0 +1,41 @@
+=== CITATIONS ===
+Keep this file in your capstone folder. Add to it as you go.
+If you borrowed it, cite it. If AI made it, cite it. Not sure? Cite it.
+
+AI-ASSISTED CODE
+----------------
+actually none, nothing broke that I couldn't resolve myself (surprisingly)
+Tool:
+Prompt:
+Used in:
+Changes:
+
+AI-GENERATED MEDIA
+------------------
+File: neon_sakura, profile.jpg, image.png, crest.jpg
+Tool:
+Prompt:
+1. generate an image which you think best fits the term "neon sakura"
+2. can you make the real life photo have the same style as the other image i have provided? The goal is to make a persona that keeps the facial features, but in the style of the second image?
+3.can you remove the video from this file and just leave the audio track?
+4.perfect, now can loop this video, so it matches the length of the audio file you just extracted?
+5. Generate a picture of a russian crest
+
+MEDIA SOURCES
+-------------
+What it is:
+  File: 
+  Source: grok AI
+  URL: https://grok.com/
+  License:
+
+Font
+  Name:Montserrat
+  Source:   Google Fonts
+  URL:https://fonts.google.com/selection/embed
+  License:  SIL Open Font License
+
+Icon set
+  Source:   Phosphor Icons
+  URL:      https://phosphoricons.com
+  License:  MIT
